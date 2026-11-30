@@ -236,3 +236,23 @@ section[id],#book{scroll-margin-top:76px}
 @media (max-width:959px){
   .section{content-visibility:auto;contain-intrinsic-size:auto 1000px}
 }
+
+/* WhatsApp + Instagram (footer, contact, floating button) */
+.social{display:flex;align-items:center;justify-content:inherit;gap:.65rem;margin:.85rem 0 0;flex-wrap:wrap}
+.center .social{justify-content:center}
+.social-link{display:inline-flex;align-items:center;justify-content:center;width:2.5rem;height:2.5rem;border-radius:999px;text-decoration:none;border:1px solid currentColor;color:inherit;background:transparent;transition:background .15s,color .15s,border-color .15s}
+.social-link svg{display:block;width:1.2rem;height:1.2rem}
+.section .social-link{color:var(--charcoal);border-color:var(--line);background:var(--white)}
+.section .social-link:hover{color:var(--gold-text);border-color:var(--gold);background:var(--cream)}
+.site-footer .social{margin-top:.9rem}
+.site-footer .social-link{color:#E8C96A;border-color:rgba(232,201,106,.45)}
+.site-footer .social-link:hover{color:#fff;border-color:#fff;background:rgba(255,255,255,.08)}
+.wa-float{position:fixed;z-index:40;right:calc(1rem + env(safe-area-inset-right,0px));bottom:calc(1rem + env(safe-area-inset-bottom,0px));width:3.25rem;height:3.25rem;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;background:var(--charcoal);color:#E8C96A;box-shadow:0 4px 18px rgba(43,43,43,.22);text-decoration:none;border:1px solid rgba(232,201,106,.35);transition:background .15s,color .15s,transform .15s}
+.wa-float svg{width:1.45rem;height:1.45rem;display:block}
+.wa-float:hover{background:#1a1a1a;color:#fff}
+.wa-float:active{transform:translateY(1px)}
+.wa-float[hidden]{display:none!important}
+@media (max-width:959px){
+  #book .booking,#booking-form{padding-bottom:5rem}
+  .wa-float{width:3rem;height:3rem}
+}
