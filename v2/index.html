@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-z2BXourwVfwdcqhhc4B/Uz0vubXNFBhfzbLioxQqtxU=' https://www.clarity.ms https://scripts.clarity.ms https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data: https://*.clarity.ms https://c.bing.com; font-src 'self'; connect-src 'self' https://*.clarity.ms https://c.bing.com https://cloudflareinsights.com https://*.cloudflareinsights.com; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
+<script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zluaxmrf94");</script>
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Chittanando: Soul Speak, Awaken the Genius, and Private Coaching</title>
 <meta name="description" content="Soul Speak (Atmananda) is the entry: a 45-minute Automatic Writing session for US$100. From there, Awaken the Genius Within or a year of Private Integration Coaching. Inspired to ignite the fire within.">
@@ -165,7 +166,7 @@
     <noscript><p class="notice">The calendar needs JavaScript. You can still <a href="mailto:ig.permaheal@gmail.com?subject=Session%20enquiry%20%E2%80%94%20Chittanando&amp;body=Hello%20Chittanando%2C%0A%0AI%20would%20like%20to%20request%20a%20session.%0A%0ASession%3A%20%0APreferred%20dates%2Ftimes%20(with%20my%20time%20zone)%3A%20%0AName%3A%20%0APhone%2FWhatsApp%3A%20%0ACountry%3A%20%0AWhat%20I%20would%20like%20to%20work%20on%3A%20%0A%0AThank%20you.">write by email</a>.</p></noscript>
     <div id="booking" class="booking" data-state="ready">
       <p id="booking-status" class="notice" hidden role="status" aria-live="polite"></p>
-      <form id="booking-form" novalidate>
+      <form id="booking-form" novalidate data-clarity-mask="true">
         <fieldset class="step">
           <legend><span class="num">1</span> Choose what you are requesting</legend>
           <div class="choices">
@@ -185,7 +186,7 @@
       <span class="choice-meta">20 min · free discovery call</span></span>
     </label></div>
         </fieldset>
-        <fieldset class="step" id="step-time">
+        <fieldset class="step" id="step-time" data-clarity-unmask="true">
           <legend><span class="num">2</span> Pick a date and time</legend>
           <p class="hint" id="tz-hint">Times are shown in your time zone, with India Standard Time (IST) alongside. The daily 3:00–4:30 pm IST window is a starting point and can be adjusted.</p>
           <div class="day-nav">
