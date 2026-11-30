@@ -74,7 +74,12 @@ window.CHITTANANDO_CONFIG = {
           "18:00"
         ]
       ],
-      "sun": []
+      "sun": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
     },
     "closedDates": []
   }
