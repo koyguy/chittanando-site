@@ -1,26 +1,39 @@
-// Runtime settings. apiBase = public URL of the booking API ('' = same origin). If the API is unreachable,
-// the booking form switches to 'email mode' and uses the availability rules below to show times.
+// v3 booking config. showPrices is baked into the HTML at render time as well.
 window.CHITTANANDO_CONFIG = {
   "apiBase": "",
   "email": "ig.permaheal@gmail.com",
   "timezone": "Asia/Kolkata",
   "tzLabel": "IST",
+  "defaultService": "soul-speak",
+  "showPrices": true,
   "services": [
     {
-      "id": "enquiry",
-      "duration": 20
-    },
-    {
-      "id": "mind-mastery",
-      "duration": 60
-    },
-    {
       "id": "soul-speak",
-      "duration": 45
+      "name": "Soul Speak",
+      "short": "Soul Speak",
+      "duration": 45,
+      "grace": 15
+    },
+    {
+      "id": "meditation",
+      "name": "Meditation / Mind Mastery",
+      "short": "Meditation session",
+      "duration": 60,
+      "grace": 0
+    },
+    {
+      "id": "discovery",
+      "name": "Discovery call",
+      "short": "Discovery call",
+      "duration": 20,
+      "grace": 0
     }
   ],
   "availability": {
-    "slotIntervalMinutes": 60,
+    "window": [
+      "10:00",
+      "18:00"
+    ],
     "minNoticeHours": 24,
     "bookingWindowDays": 60,
     "daysPerPage": 14,
@@ -61,7 +74,12 @@ window.CHITTANANDO_CONFIG = {
           "18:00"
         ]
       ],
-      "sun": []
+      "sun": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
     },
     "closedDates": []
   }
