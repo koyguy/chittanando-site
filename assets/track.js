@@ -387,8 +387,9 @@
 
   function fieldName(el) {
     if (!el) return '';
+    if (el.tagName === 'BUTTON' || el.type === 'submit' || el.type === 'button') return '';
     const n = (el.name || el.id || '').replace(/^f-/, '');
-    if (!n || n === 'website') return '';
+    if (!n || n === 'website' || n === 'submit-btn') return '';
     return n.slice(0, 30);
   }
 
